@@ -93,7 +93,7 @@ var user_initials = Upper(
 ## 8-Digit Date
 Thanks to some convenience functions this one is fairly simple. We can use Today to grab today's date. That will return a date object, we want to format it, so we'll head over to the text functions for that piece.
 
-![Text functions | ArcGIS Arcade | Esri Developer](/img/posts/2024-12-27-arcade-doc-snippet-01.png){fig-alt="Screenshot of the Arcade TEXT function"}
+![Text functions | ArcGIS Arcade | Esri Developer](/img/posts/2024-12-27-arcade-doc-snippet-02.png){fig-alt="Screenshot of the Arcade TEXT function"}
 
 Text will take any value and convert it into a text value, it has an optional format parameter that we'll use to specify how we want our date to be outputted; the eight-digit pattern looks like: "YMMDD"
 
@@ -138,7 +138,7 @@ var feature_count = Count(current_features) + 1
 
 A problem that we'll run into though, is this number isn't padded. If we keep it as-is, then our Asset IDs will end up looking like this:
 
-```
+```text
 DRS_JC_20241223_1
 DRS_JC_20241223_10
 DRS_JC_20241223_100
